@@ -80,6 +80,7 @@ export default function RootLayout({
   return (
     <html lang="it" className={`${cormorant.variable} ${manrope.variable}`}>
       <head>
+        <script defer src="/meta-consent.js" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }}
