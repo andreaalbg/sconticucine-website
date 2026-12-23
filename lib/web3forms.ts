@@ -90,7 +90,7 @@ export async function submitWeb3Forms(formData: FormData): Promise<void> {
     throw new Error('Invio non riuscito')
   }
   const json = (await res.json()) as { success?: boolean; message?: string }
-  if (!json.success) {
+  if (json.success !== true) {
     throw new Error(json.message ?? 'Invio non riuscito')
   }
 }
